@@ -1,0 +1,12 @@
+import pandas as pd
+df=pd.read_excel("data\\processed\\ApexPlanet_cleaned_Sales_Dataset.xlsx")
+print("\nDataset Shape")
+print(df.shape)
+print("Dataset Information")
+print(df.info())
+print("\nDescriptive Statistics")
+print(df.describe())
+print("\nUnique Values")
+print(df.nunique())
+print("\nMissing Values")
+print(df.isnull().sum())
